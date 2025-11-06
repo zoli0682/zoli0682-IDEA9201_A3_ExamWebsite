@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Booking successful – Re-certification Exam</title>
+    <style>
+      :root {
+        --bg: #f5f7f9;
+        --text: #1b1b1b;
+        --muted: #5d6b7a;
+        --brand: #0667a9;
+        --brand-2: #0f7cc6;
+        --accent: #00a88f;
+        --border: #d9e1e8;
+        --focus: #ffbf47;
+        --link: #0b69c7;
+        --link-hover: #084b8a;
+        --radius: 14px;
+        --shadow: 0 6px 28px rgba(16, 38, 58, 0.08),
+          0 2px 8px rgba(16, 38, 58, 0.06);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+          "Helvetica Neue", Arial;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: linear-gradient(180deg, var(--brand), var(--brand-2));
+        color: #fff;
+        box-shadow: var(--shadow);
+      }
+      .header-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 14px 20px;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .brand {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        color: #fff;
+        text-decoration: none;
+      }
+      .brand img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #fff;
+        padding: 6px;
+      }
+      .brand span {
+        font-weight: 700;
+      }
+
+      .masthead {
+        background: linear-gradient(180deg, #0b4b8f, #0c68b8);
+        color: #fff;
+        border-top: 6px solid #0b3d70;
+        padding: 26px 0 46px;
+      }
+      .masthead-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .crumbs {
+        font-size: 14px;
+      }
+      .crumbs a {
+        color: #fff;
+        text-decoration: underline;
+      }
+      .masthead h1 {
+        font-size: 44px;
+        line-height: 1.15;
+        margin: 10px 0 8px;
+        letter-spacing: -0.02em;
+      }
+
+      .container {
+        max-width: 1100px;
+        margin: -24px auto 40px;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
+
+      .card {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: 22px;
+      }
+      .ok {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #e6f4ea;
+        border: 1px solid #cdebd6;
+        color: #0b5c2a;
+        padding: 8px 12px;
+        border-radius: 999px;
+        font-weight: 800;
+      }
+      .rows {
+        display: grid;
+        grid-template-columns: 240px 1fr;
+        gap: 10px;
+        align-items: start;
+      }
+      .rows div {
+        padding: 6px 0;
+        border-bottom: 1px dashed #e6edf3;
+      }
+
+      .actions {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 14px;
+      }
+      .btn {
+        display: inline-block;
+        background: var(--brand-2);
+        color: #fff !important;
+        text-decoration: none;
+        padding: 0.9rem 1.1rem;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+      }
+      .btn:hover {
+        background: var(--brand);
+      }
+      .btn-outline {
+        display: inline-block;
+        background: #fff;
+        color: var(--link);
+        border: 1px solid var(--border);
+        padding: 0.9rem 1.1rem;
+        border-radius: 12px;
+        text-decoration: none;
+      }
+
+      .muted {
+        color: var(--muted);
+      }
+
+      .brand img {
+        height: 56px; /* 你也可以用 48/60，根据头部高度调整 */
+        width: auto; /* 按比例缩放，不拉伸 */
+        border-radius: 0; /* 取消圆角，避免被裁成椭圆 */
+        padding: 0; /* 去掉内边距，避免内容被挤压 */
+        background: transparent;
+        display: block;
+        object-fit: contain; /* 适配高宽限制 */
+      }
+
+      /* 确保容器不会裁剪图片 */
+      .brand,
+      .header-inner {
+        overflow: visible;
+      }
+    </style>
+  </head>
+  <body>
+    <header role="banner">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img
+            alt="Australian Government crest (placeholder)"
+            src="./Icons.png"
+            style="height: 48px; width: 220px"
+          />
+          <span>Re-certification Exam</span>
+        </a>
+      </div>
+    </header>
+
+    <section class="masthead" role="region" aria-label="Success hero">
+      <div class="masthead-inner">
+        <nav class="crumbs" aria-label="Breadcrumb"></nav>
+        <h1>Booking successful</h1>
+      </div>
+    </section>
+
+    <main class="container" role="main">
+      <section class="card">
+        <p class="ok">✔ Your appointment has been booked</p>
+        <p class="muted">
+          A confirmation email has been sent to you. Please bring your valid ID
+          on the exam day.
+        </p>
+        <div class="rows" style="margin-top: 8px">
+          <div><strong>Booking reference</strong></div>
+          <div id="ref-ref">REE-2025-001238</div>
+          <div><strong>Candidate</strong></div>
+          <div id="ref-name">Jane Doe</div>
+          <div><strong>Email</strong></div>
+          <div id="ref-email">jane.doe@example.com</div>
+          <div><strong>Mode</strong></div>
+          <div id="ref-mode">Test centre</div>
+          <div><strong>Centre</strong></div>
+          <div id="ref-centre">Centre A — CBD Campus</div>
+          <div><strong>Date & time</strong></div>
+          <div>
+            <span id="ref-date">2025-11-28</span>,
+            <span id="ref-slot">09:00–10:30</span>
+          </div>
+          <div><strong>Exam</strong></div>
+          <div>Re-certification Eligibility Exam (90 minutes)</div>
+          <div><strong>Fee</strong></div>
+          <div>AUD $180.00</div>
+          <div><strong>ID type</strong></div>
+          <div id="ref-idtype">Passport</div>
+          <div><strong>Nationality</strong></div>
+          <div id="ref-nationality">China</div>
+          <div><strong>ID number</strong></div>
+          <div id="ref-idnum">E12345678</div>
+          <div><strong>ID expiry date</strong></div>
+          <div id="ref-idexp">2034-10-01</div>
+          <div><strong>Issuing authority</strong></div>
+          <div id="ref-issuer">
+            National Immigration Administration of the People's Republic of
+            China
+          </div>
+        </div>
+        <div class="actions">
+          <a class="btn" href="#">Add to calendar</a>
+          <a class="btn-outline" href="#" onclick="window.print();return false;"
+            >Print confirmation</a
+          >
+          <a class="btn-outline" href="index.html">Back to home</a>
+        </div>
+      </section>
+
+      <section class="card" aria-label="Help">
+        <h2>Need to change your booking?</h2>
+        <p class="muted">
+          You can reschedule once for free (≥ 5 business days before your slot).
+          Contact
+          <a href="mailto:recert@education.gov.example"
+            >recert@education.gov.example</a
+          >
+          or call <a href="tel:1800123456">1800 123 456</a>.
+        </p>
+      </section>
+    </main>
+
+    <script>
+      // Defaults used when URL params are missing
+      const defaults = {
+        name: "Jane Doe",
+        email: "jane.doe@example.com",
+        date: "2025-11-28",
+        slot: "09:00–10:30",
+        city: "Sydney",
+        centre: "Centre A — CBD Campus",
+        mode: "Test centre",
+        idtype: "Passport",
+        nationality: "China",
+        idnum: "E12345678",
+        idexp: "2034-10-01",
+        issuer:
+          "National Immigration Administration of the People's Republic of China",
+      };
+
+      const p = new URLSearchParams(location.search);
+      function val(key) {
+        return p.get(key) || defaults[key] || "";
+      }
+
+      // fill values
+      document.getElementById("ref-name").textContent = val("name");
+      document.getElementById("ref-email").textContent = val("email");
+      document.getElementById("ref-date").textContent = val("date");
+      document.getElementById("ref-slot").textContent = val("slot");
+      document.getElementById("ref-mode").textContent = val("mode");
+      document.getElementById("ref-centre").textContent = val("centre");
+      document.getElementById("ref-idtype").textContent = val("idtype");
+      document.getElementById("ref-nationality").textContent =
+        val("nationality");
+      document.getElementById("ref-idnum").textContent = val("idnum");
+      document.getElementById("ref-idexp").textContent = val("idexp");
+      document.getElementById("ref-issuer").textContent = val("issuer");
+
+      // simple reference: keep static or generate random-ish
+      const ref =
+        "REE-2025-" + String(Math.floor(Math.random() * 900000) + 100000);
+      document.getElementById("ref-ref").textContent = ref;
+    </script>
+  </body>
+</html>

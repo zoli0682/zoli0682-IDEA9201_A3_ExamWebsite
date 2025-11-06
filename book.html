@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book the Re-certification Eligibility Exam</title>
+    <style>
+      :root {
+        --bg: #f5f7f9;
+        --text: #1b1b1b;
+        --muted: #5d6b7a;
+        --brand: #0667a9;
+        --brand-2: #0f7cc6;
+        --accent: #00a88f;
+        --border: #d9e1e8;
+        --focus: #ffbf47;
+        --link: #0b69c7;
+        --link-hover: #084b8a;
+        --radius: 14px;
+        --shadow: 0 6px 28px rgba(16, 38, 58, 0.08),
+          0 2px 8px rgba(16, 38, 58, 0.06);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.55 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu,
+          "Helvetica Neue", Arial;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: linear-gradient(180deg, var(--brand), var(--brand-2));
+        color: #fff;
+        box-shadow: var(--shadow);
+      }
+      .header-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 14px 20px;
+        display: flex;
+        gap: 12px;
+        align-items: center;
+      }
+      .brand {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        color: #fff;
+        text-decoration: none;
+      }
+      .brand img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: #fff;
+        padding: 6px;
+      }
+      .brand span {
+        font-weight: 700;
+      }
+
+      .masthead {
+        background: linear-gradient(180deg, #0b4b8f, #0c68b8);
+        color: #fff;
+        border-top: 6px solid #0b3d70;
+        padding: 26px 0 46px;
+      }
+      .masthead-inner {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .crumbs {
+        font-size: 14px;
+      }
+      .crumbs a {
+        color: #fff;
+        text-decoration: underline;
+      }
+      .masthead h1 {
+        font-size: 44px;
+        line-height: 1.15;
+        margin: 10px 0 8px;
+        letter-spacing: -0.02em;
+      }
+      .lead {
+        font-size: 20px;
+        max-width: 68ch;
+        margin: 0;
+      }
+
+      .container {
+        max-width: 1120px;
+        margin: -24px auto 40px;
+        padding: 0 20px;
+        display: grid;
+        grid-template-columns: 1fr 360px;
+        gap: 22px;
+      }
+      @media (max-width: 980px) {
+        .container {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .panel {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        padding: 22px;
+      }
+      .panel h2 {
+        font-size: 22px;
+        margin: 0 0 10px;
+      }
+
+      .fieldset {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+        margin: 16px 0;
+      }
+      .legend {
+        font-weight: 700;
+        color: #2a3948;
+        margin-bottom: 8px;
+      }
+
+      .grid2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+      @media (max-width: 760px) {
+        .grid2 {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      label {
+        display: block;
+        font-weight: 600;
+        margin: 0.2rem 0;
+      }
+      input[type="text"],
+      input[type="email"],
+      input[type="date"],
+      select {
+        width: 100%;
+        padding: 0.65rem 0.8rem;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+      }
+
+      .slot-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+      @media (max-width: 760px) {
+        .slot-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      .slot {
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 0.7rem 0.8rem;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .slot input {
+        accent-color: #0f7cc6;
+      }
+
+      .radio-tabs {
+        display: flex;
+        gap: 10px;
+        margin: 8px 0 12px;
+      }
+      .radio-tabs input {
+        display: none;
+      }
+      .radio-tabs label {
+        padding: 0.6rem 0.9rem;
+        border: 1px solid var(--border);
+        border-radius: 999px;
+        cursor: pointer;
+      }
+      .radio-tabs input:checked + label {
+        background: #eaf3fb;
+        border-color: #cfe2f6;
+        color: #0a4680;
+        font-weight: 700;
+      }
+
+      .section {
+        margin: 12px 0;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      .hint {
+        font-size: 14px;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+
+      .summary {
+        position: sticky;
+        top: 88px;
+      }
+      .summary ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 8px;
+      }
+      .row {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .price {
+        font-size: 22px;
+        font-weight: 800;
+      }
+
+      .btn {
+        display: inline-block;
+        background: var(--brand-2);
+        color: #fff !important;
+        text-decoration: none;
+        padding: 0.9rem 1.1rem;
+        border-radius: 12px;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+      }
+      .btn:hover {
+        background: var(--brand);
+      }
+
+      .agree {
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+        margin-top: 10px;
+      }
+      :focus {
+        outline: 3px solid var(--focus);
+        outline-offset: 2px;
+      }
+
+      .brand img {
+        height: 56px; /* 你也可以用 48/60，根据头部高度调整 */
+        width: auto; /* 按比例缩放，不拉伸 */
+        border-radius: 0; /* 取消圆角，避免被裁成椭圆 */
+        padding: 0; /* 去掉内边距，避免内容被挤压 */
+        background: transparent;
+        display: block;
+        object-fit: contain; /* 适配高宽限制 */
+      }
+
+      /* 确保容器不会裁剪图片 */
+      .brand,
+      .header-inner {
+        overflow: visible;
+      }
+    </style>
+  </head>
+  <body>
+    <header role="banner">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img
+            alt="Australian Government crest (placeholder)"
+            src="./Icons.png"
+            style="height: 48px; width: 220px"
+          />
+          <span>Re-certification Exam</span>
+        </a>
+      </div>
+    </header>
+
+    <section class="masthead" role="region" aria-label="Booking hero">
+      <div class="masthead-inner">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <a href="#">Home</a> ›
+          <a href="index.html">About Degree Expiry & Re‑certification Exam</a> ›
+          <a href="#">Eligibility</a> › Book
+        </nav>
+        <h1>Book the Re-certification Eligibility Exam</h1>
+        <p class="lead">
+          Choose a delivery mode, pick a time, and confirm your details. You’ll
+          receive a booking confirmation by email.
+        </p>
+      </div>
+    </section>
+
+    <main class="container" role="main">
+      <form class="panel" action="#" method="post" novalidate>
+        <h2>1. Delivery mode</h2>
+        <div class="radio-tabs" role="tablist" aria-label="Delivery mode">
+          <input type="radio" name="mode" id="mode-centre" checked />
+          <label for="mode-centre" role="tab" aria-selected="true"
+            >Test centre</label
+          >
+          <input type="radio" name="mode" id="mode-online" />
+          <label for="mode-online" role="tab" aria-selected="false"
+            >Online proctored</label
+          >
+        </div>
+
+        <div class="fieldset section" id="centre-fields" aria-live="polite">
+          <div class="legend">Choose a centre</div>
+          <div class="grid2">
+            <div>
+              <label for="city">City / Region</label>
+              <select id="city" required>
+                <option value="" disabled>Select a city</option>
+                <option>Sydney</option>
+                <option>Melbourne</option>
+                <option>Brisbane</option>
+                <option>Perth</option>
+                <option>Adelaide</option>
+              </select>
+            </div>
+            <div>
+              <label for="centre">Test centre</label>
+              <select id="centre" required>
+                <option value="" disabled>Select a centre</option>
+                <option>Centre A — CBD Campus</option>
+                <option>Centre B — West Campus</option>
+                <option>Centre C — East Campus</option>
+              </select>
+              <p class="hint">Bring photo ID and arrive 15 minutes early.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="fieldset section" id="online-fields">
+          <div class="legend">Online requirements</div>
+          <ul>
+            <li>Stable internet, webcam, and microphone required.</li>
+            <li>Quiet room with no interruptions during your slot.</li>
+            <li>Photo ID check at start of session.</li>
+          </ul>
+        </div>
+
+        <h2>2. Date & time</h2>
+        <div class="grid2">
+          <div>
+            <label for="date">Select a date</label>
+            <input type="date" id="date" required />
+          </div>
+          <div>
+            <label>Available time slots</label>
+            <div class="slot-grid" role="group" aria-label="Time slots">
+              <label class="slot"
+                ><input name="slot" type="radio" required /> 09:00–10:30</label
+              >
+              <label class="slot"
+                ><input name="slot" type="radio" /> 11:00–12:30</label
+              >
+              <label class="slot"
+                ><input name="slot" type="radio" /> 13:30–15:00</label
+              >
+              <label class="slot"
+                ><input name="slot" type="radio" /> 15:30–17:00</label
+              >
+              <label class="slot"
+                ><input name="slot" type="radio" /> 18:00–19:30</label
+              >
+              <label class="slot"
+                ><input name="slot" type="radio" /> 20:00–21:30</label
+              >
+            </div>
+          </div>
+        </div>
+
+        <h2>3. Your details</h2>
+        <div class="grid2">
+          <div>
+            <label for="name">Full name</label>
+            <input type="text" id="name" autocomplete="name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" autocomplete="email" required />
+          </div>
+        </div>
+
+        <div class="fieldset section" aria-label="ID document">
+          <div class="legend">ID document</div>
+          <div class="grid2">
+            <div>
+              <label for="idtype">ID type</label>
+              <select id="idtype" required>
+                <option value="" disabled>Select an ID type</option>
+                <option>Passport</option>
+                <option>National ID</option>
+                <option>Driver licence</option>
+              </select>
+            </div>
+            <div>
+              <label for="nationality">Nationality</label>
+              <select id="nationality" required>
+                <option value="" disabled>Select nationality</option>
+                <option>China</option>
+                <option>Australia</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="idnum">ID number</label>
+              <input
+                type="text"
+                id="idnum"
+                inputmode="latin"
+                pattern="[A-Za-z0-9]+"
+                required
+              />
+              <p class="hint">Special characters are not allowed.</p>
+            </div>
+            <div>
+              <label for="idexp">ID expiry date</label>
+              <input type="date" id="idexp" required />
+            </div>
+            <div style="grid-column: 1 / -1">
+              <label for="issuer">Issuing authority</label>
+              <input
+                type="text"
+                id="issuer"
+                placeholder="E.g. National Immigration Administration of the People's Republic of China"
+                required
+              />
+            </div>
+          </div>
+          <div
+            style="
+              margin-top: 10px;
+              padding: 12px 14px;
+              border: 1px solid var(--border);
+              border-radius: 10px;
+              background: #f6fafc;
+            "
+          >
+            <strong>Important!</strong> Please ensure you bring a valid,
+            unexpired ID document on the exam day.
+          </div>
+        </div>
+
+        <h2>4. Review & confirm</h2>
+        <div class="agree">
+          <input id="agree" type="checkbox" required />
+          <label for="agree"
+            >I confirm my information is correct and agree to the
+            <a href="#">Reschedule & refund policy</a>.</label
+          >
+        </div>
+
+        <div
+          style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap"
+        >
+          <button class="btn" type="button" id="book-btn">
+            Book appointment
+          </button>
+          <a class="btn" href="eligibility.html">Back to eligibility</a>
+        </div>
+      </form>
+
+      <aside class="panel summary" aria-label="Order summary">
+        <h2>Summary</h2>
+        <ul>
+          <li class="row"><span>Exam fee</span><span>$180.00</span></li>
+          <li class="row"><span>Mode</span><span>Centre / Online</span></li>
+          <li class="row"><span>Duration</span><span>90 minutes</span></li>
+          <li class="row">
+            <span>Policy</span><span>Reschedule once (≥5 business days)</span>
+          </li>
+        </ul>
+        <hr
+          style="
+            border: none;
+            border-top: 1px solid var(--border);
+            margin: 12px 0;
+          "
+        />
+        <div class="row">
+          <span class="price">$180.00</span><span class="muted">AUD</span>
+        </div>
+        <p class="muted" style="margin-top: 8px">
+          Taxes included where applicable.
+        </p>
+      </aside>
+    </main>
+
+    <script>
+      // --- Default values for all fields ---
+      const defaults = {
+        name: "Jane Doe",
+        email: "jane.doe@example.com",
+        date: "2055-11-28",
+        slot: "09:00–10:30",
+        city: "Sydney",
+        centre: "Centre A — CBD Campus",
+        mode: "Test centre",
+        idtype: "Passport",
+        nationality: "China",
+        idnum: "E12345678",
+        idexp: "2056-10-01",
+        issuer:
+          "National Immigration Administration of the People's Republic of China",
+      };
+
+      // Prefill UI with defaults
+      function prefill() {
+        document.getElementById("name").value = defaults.name;
+        document.getElementById("email").value = defaults.email;
+        document.getElementById("date").value = defaults.date;
+        document.getElementById("idnum").value = defaults.idnum;
+        document.getElementById("idexp").value = defaults.idexp;
+        document.getElementById("issuer").value = defaults.issuer;
+
+        // selects by visible text
+        function selectByText(sel, text) {
+          for (const opt of sel.options) {
+            if (opt.text.trim() === text) {
+              sel.value = opt.value;
+              break;
+            }
+          }
+        }
+        selectByText(document.getElementById("city"), defaults.city);
+        selectByText(document.getElementById("centre"), defaults.centre);
+        selectByText(document.getElementById("idtype"), defaults.idtype);
+        selectByText(
+          document.getElementById("nationality"),
+          defaults.nationality
+        );
+
+        // mode
+        if (defaults.mode === "Test centre") {
+          document.getElementById("mode-centre").checked = true;
+        } else {
+          document.getElementById("mode-online").checked = true;
+        }
+
+        // time slot: match label text
+        document.querySelectorAll(".slot").forEach((lbl) => {
+          if (lbl.textContent.trim().includes(defaults.slot)) {
+            const r = lbl.querySelector("input[type='radio']");
+            if (r) r.checked = true;
+          }
+        });
+      }
+
+      // Navigate to success with URL params
+      function book() {
+        const data = {
+          name: document.getElementById("name").value,
+          email: document.getElementById("email").value,
+          date: document.getElementById("date").value,
+          idtype: document.getElementById("idtype").value,
+          nationality: document.getElementById("nationality").value,
+          idnum: document.getElementById("idnum").value,
+          idexp: document.getElementById("idexp").value,
+          issuer: document.getElementById("issuer").value,
+          centre: document.getElementById("centre").value,
+          city: document.getElementById("city").value,
+          mode:
+            document.querySelector("input[name='mode']:checked").id ===
+            "mode-centre"
+              ? "Test centre"
+              : "Online proctored",
+          slot: (document.querySelector("input[name='slot']:checked") || {})
+            .parentElement
+            ? document
+                .querySelector("input[name='slot']:checked")
+                .parentElement.innerText.trim()
+            : "",
+        };
+        const query = new URLSearchParams(data).toString();
+        window.location.href = `bookSuccess.html?${query}`;
+      }
+
+      prefill();
+      document.getElementById("book-btn").addEventListener("click", book);
+    </script>
+  </body>
+</html>
